@@ -1,5 +1,15 @@
 Welcome to the DIY_by_Santana wiki!
 
+# v1.2
+- DiyABoard2x1 ![DiyABoard2x1](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyABoard2x1.png) (add DiyABoard2x1)
+-- A 2x1 meter wooden board. For testing, this has a collider that collides with the player as the scene loads.
+- DiyRugAs![DiyRugAs](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyRugAs.png) (add DiyRugAs)
+-- Small rug.
+- DiyRugDpaw![DiyRugDpaw](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyRugDpaw.png) (add DiyRugDpaw)
+-- Dog paw rug.
+
+***
+# v1.0~
 - DiyANailBoxC ![DiyANailBoxC](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyANailBoxC.png) (add DiyANailBoxC)
 - DiyChusionA ![DiyChusionA](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyChusionA.png) (add DiyChusionA)
 - DiyChusionB ![DiyChusionB](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyChusionB.png) (add DiyChusionB)
