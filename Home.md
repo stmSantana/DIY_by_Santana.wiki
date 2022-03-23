@@ -1,5 +1,20 @@
 Welcome to the DIY_by_Santana wiki!
 
+# v1.4 Tableware
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyCratesB.png) DiyCratesB
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyTwCupA.png) DiyTwCupA
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyTwCuttingBoardA.png) DiyTwCuttingBoardA
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyTwDishBL.png) DiyTwDishBL
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyTWDishBO.png) DiyTWDishBO
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyTwDishBowlA.png) DiyTwDishBowlA
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyTwDishBowlB.png) DiyTwDishBowlB
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyTwDishPlateA.png) DiyTwDishPlateA
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyTwFork.png) DiyTwFork
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyTwSpatulaSpoon.png) DiyTwSpatulaSpoon
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyTwSpoon.png) DiyTwSpoon
+
+<hr>
+
 # v1.2
 - DiyABoard2x1 ![DiyABoard2x1](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyABoard2x1.png) (add DiyABoard2x1)
 -- A 2x1 meter wooden board. For testing, This board will collide with the player after the scene is loaded.
@@ -9,7 +24,7 @@ Welcome to the DIY_by_Santana wiki!
 -- Dog paw rug.
 
 ***
-# v1.0~
+# v1.0
 - DiyANailBoxC ![DiyANailBoxC](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyANailBoxC.png) (add DiyANailBoxC)
 - DiyChusionA ![DiyChusionA](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyChusionA.png) (add DiyChusionA)
 - DiyChusionB ![DiyChusionB](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyChusionB.png) (add DiyChusionB)
