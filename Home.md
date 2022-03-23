@@ -2,7 +2,7 @@ Welcome to the DIY_by_Santana wiki!
 
 # v1.2
 - DiyABoard2x1 ![DiyABoard2x1](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyABoard2x1.png) (add DiyABoard2x1)
--- A 2x1 meter wooden board. For testing, this has a collider that collides with the player as the scene loads.
+-- A 2x1 meter wooden board. For testing, This board will collide with the player after the scene is loaded.
 - DiyRugAs![DiyRugAs](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyRugAs.png) (add DiyRugAs)
 -- Small rug.
 - DiyRugDpaw![DiyRugDpaw](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyRugDpaw.png) (add DiyRugDpaw)
