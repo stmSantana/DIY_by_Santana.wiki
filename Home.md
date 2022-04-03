@@ -1,5 +1,11 @@
 Welcome to the DIY_by_Santana wiki!
 
+# v1.4.2 KingBed
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed0Pillow.png) DiyBed0Pillow - Pillow, Material for crafting bed.
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed0KingF.png) DiyBed0KingF - KingBed frame, Material for crafting bed.
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed0KingM.png) DiyBed0KingM - KingBed material, Material for crafting bed.
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed1King.png) DiyBed1King - King Bed. (For sleep)
+
 # v1.4 Tableware
 - ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyCratesB.png) DiyCratesB (add diycratesb) - A small crate.
 - ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyTwCupA.png) DiyTwCupA
