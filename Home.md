@@ -1,7 +1,12 @@
 Welcome to the DIY_by_Santana wiki!
 
-# v1.4.2 KingBed
-- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed0Pillow.png) DiyBed0Pillow - Pillow, Material for crafting bed.
+# v1.4.3 Bed
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed0SmallP.png) DiyBed0SmallP - Small Pillow, Material for crafting bed.
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed0SmallF.png) DiyBed0SmallF - Small frame, Material for crafting bed.
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed0SmallM.png) DiyBed0SmallM - Small material, Material for crafting bed.
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed1Small.png) DiyBed1Small - Small Bed. (For sleep)
+
+- ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed0Pillow.png) DiyBed0Pillow - KingBed Pillow, Material for crafting bed.
 - ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed0KingF.png) DiyBed0KingF - KingBed frame, Material for crafting bed.
 - ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed0KingM.png) DiyBed0KingM - KingBed material, Material for crafting bed.
 - ![](https://github.com/stmSantana/DIY_by_Santana/blob/main/Images/DiyBed1King.png) DiyBed1King - King Bed. (For sleep)
